@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato / Suporte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Contato com o Suporte</h1>
 
+        <form id="formulario" novalidate>
+            <div class="grupo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome">
+                <span class="mensagem-erro" id="erroNome"></span>
+            </div>
+
+            <div class="grupo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email">
+                <span class="mensagem-erro" id="erroEmail"></span>
+            </div>
+
+            <div class="grupo">
+                <label for="assunto">Assunto</label>
+                <select id="assunto">
+                    <option value="">Selecione...</option>
+                    <option value="Dúvida">Dúvida</option>
+                    <option value="Reclamação">Reclamação</option>
+                    <option value="Sugestão">Sugestão</option>
+                    <option value="Outro">Outro</option>
+                </select>
+                <span class="mensagem-erro" id="erroAssunto"></span>
+            </div>
+
+            <div class="grupo escondido" id="grupoQual">
+                <label for="qual">Qual?</label>
+                <input type="text" id="qual">
+                <span class="mensagem-erro" id="erroQual"></span>
+            </div>
+
+            <div class="grupo">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" rows="5"></textarea>
+                <span class="mensagem-erro" id="erroMensagem"></span>
+            </div>
+
+            <div class="grupo">
+                <label for="telefone">Telefone (opcional)</label>
+                <input type="tel" id="telefone" placeholder="(99) 99999-9999">
+                <span class="mensagem-erro" id="erroTelefone"></span>
+            </div>
+
+            <div class="grupo">
+                <label class="linha-checkbox" for="autorizo">
+                    <input type="checkbox" id="autorizo">
+                    Autorizo contato
+                </label>
+                <span class="mensagem-erro" id="erroAutorizo"></span>
+            </div>
+
+            <button type="submit" id="botaoEnviar">Enviar</button>
+        </form>
+
+        <p id="sucesso" class="escondido"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
